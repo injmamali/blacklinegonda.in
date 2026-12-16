@@ -1,0 +1,49 @@
+:root {
+  --bg-black: #050505;
+  --bg-card: #0c0c0f;
+  --bg-elevated: #141419;
+  --red-primary: #dc2626;
+  --red-bright: #ef4444;
+  --text-white: #ffffff;
+  --text-muted: #a1a1aa;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Oswald', 'Inter', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.red-glow {
+  box-shadow: 0 0 32px rgba(220, 38, 38, 0.28);
+}
+
+.red-border-glow:hover {
+  border-color: rgba(239, 68, 68, 0.75);
+  box-shadow: 0 10px 30px -10px rgba(220, 38, 38, 0.35);
+}
+
+.carbon-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.hero-vignette {
+  background: linear-gradient(90deg, rgba(5,5,5,0.96) 0%, rgba(5,5,5,0.82) 52%, rgba(5,5,5,0.45) 100%),
+              linear-gradient(180deg, rgba(5,5,5,0.65) 0%, rgba(5,5,5,0.15) 45%, rgba(5,5,5,0.98) 100%);
+}
+
+.tab-active {
+  background-color: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+  box-shadow: 0 4px 18px rgba(220, 38, 38, 0.35);
+}
